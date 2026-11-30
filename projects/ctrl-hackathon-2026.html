@@ -1,0 +1,242 @@
+---
+layout: page
+permalink: /projects/ctrl-hackathon-2026/
+title: Construction Robotics Hackathon 2026
+description: 1st place in the Insulate the Wall challenge at the Construction Robotics Hackathon 2026 in Aachen, fitting mineral wool insulation into a timber wall with a Unitree G1 humanoid.
+---
+<style>
+  .awards { display: flex; flex-wrap: wrap; gap: 9px; margin: 14px 0 24px; }
+  .award { display: inline-flex; align-items: center; gap: 7px; padding: 6px 14px; border-radius: 999px; font-size: .88rem; font-weight: 600; border: 1px solid #1f4c34; background: #1f4c34; color: #fff; }
+  .award.gold { background: #E0B25A; border-color: #C7963B; color: #16241E; }
+  .award .aic { width: 14px; height: 14px; flex: none; }
+  @media (prefers-color-scheme: dark) {
+    .award { border-color: #34684b; }
+  }
+  .video-wrap { margin: 24px 0 32px; }
+  .video-wrap video { width: 100%; border-radius: 16px; display: block; background: #16241E; border: 1px solid var(--line); }
+  .video-wrap .cap { margin: 10px auto 0; max-width: 46em; }
+  .loop-card { margin: 20px 0 12px; border-radius: 16px; overflow: hidden; background: #16241E; border: 1px solid var(--line); padding: 18px 18px 14px; }
+  .loop-card svg { width: 100%; height: auto; display: block; }
+  .loop-k { font-family: "Inter Tight", system-ui, sans-serif; font-weight: 650; letter-spacing: 2px; fill: #E0B25A; font-size: 20px; }
+  .loop-sub { font-family: "Inter Tight", system-ui, sans-serif; fill: #B9CDBF; font-size: 20px; }
+  .loop-grp { font-family: "Inter Tight", system-ui, sans-serif; font-weight: 600; letter-spacing: 2.5px; fill: #8FA697; font-size: 18px; }
+  .loop-cn { font-family: "Inter Tight", system-ui, sans-serif; fill: #F4EFE4; font-size: 20px; }
+  .loop-ch { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; fill: #E0B25A; font-size: 19px; }
+  .loop-mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 20px; fill: #F4EFE4; }
+  .loop-gold { fill: #E0B25A; }
+  .loop-muted { font-family: "Inter Tight", system-ui, sans-serif; fill: #8FA697; font-size: 20px; }
+  @keyframes lglow { 0% { stroke: #E0B25A; } 22% { stroke: #3C5246; } 100% { stroke: #3C5246; } }
+  @keyframes lapA { 0% { opacity: 0; } 2% { opacity: 1; } 31.3% { opacity: 1; } 33.3% { opacity: 0; } 100% { opacity: 0; } }
+  @keyframes lapB { 0% { opacity: 0; } 2% { opacity: 1; } 25.1% { opacity: 1; } 27.1% { opacity: 0; } 100% { opacity: 0; } }
+  @keyframes lapC { 0% { opacity: 0; } 2% { opacity: 1; } 18.8% { opacity: 1; } 20.8% { opacity: 0; } 100% { opacity: 0; } }
+  .lnode-box { fill: #0F1A15; stroke: #3C5246; stroke-width: 3; animation: lglow 4s linear infinite both; }
+  .lA { opacity: 0; animation: lapA 12s linear infinite both; }
+  .lB { opacity: 0; animation: lapB 12s linear infinite both; }
+  .lC { opacity: 0; animation: lapC 12s linear infinite both; }
+  @media (prefers-reduced-motion: reduce) {
+    .lnode-box, .lA, .lB, .lC { animation: none !important; }
+    .l-static { opacity: 1 !important; }
+  }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 20px 0 26px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .stat .sk { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 4px; }
+  .stat .sv { font-size: 1.25rem; font-weight: 650; color: var(--text); }
+  .stat .sv span { color: var(--accent); }
+  @media (max-width: 680px) { .stats { grid-template-columns: 1fr; } }
+</style>
+
+<h1>Construction Robotics Hackathon 2026</h1>
+<p class="tag">Insulate the Wall &middot; CTRL Lab, RWTH Aachen &middot; 27–29 November 2026</p>
+
+<div class="awards">
+  <span class="award gold"><svg class="aic" viewBox="0 0 256 256" aria-hidden="true" fill="currentColor"><path d="M232,64H208V56a16,16,0,0,0-16-16H64A16,16,0,0,0,48,56v8H24A16,16,0,0,0,8,80V96a40,40,0,0,0,40,40h3.65A80.13,80.13,0,0,0,120,191.61V216H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16H136V191.58c31.94-3.23,58.44-25.64,68.08-55.58H208a40,40,0,0,0,40-40V80A16,16,0,0,0,232,64ZM48,120A24,24,0,0,1,24,96V80H48v32q0,4,.39,8Zm184-24a24,24,0,0,1-24,24h-.39q.39-4,.39-8V80h24Z"/></svg>1st Place &middot; Insulate the Wall (€1,000)</span>
+  <span class="award"><svg class="aic" viewBox="0 0 256 256" aria-hidden="true" fill="currentColor"><path d="M216,96A88,88,0,1,0,72,163.83V240a8,8,0,0,0,11.58,7.16L128,225l44.43,22.21A8,8,0,0,0,184,240V163.83A87.85,87.85,0,0,0,216,96ZM128,152a56,56,0,1,1,56-56A56.06,56.06,0,0,1,128,152Zm0-96a40,40,0,1,0,40,40A40,40,0,0,0,128,56Z"/></svg>Best Use of AI</span>
+  <span class="award"><svg class="aic" viewBox="0 0 256 256" aria-hidden="true" fill="currentColor"><path d="M216,96A88,88,0,1,0,72,163.83V240a8,8,0,0,0,11.58,7.16L128,225l44.43,22.21A8,8,0,0,0,184,240V163.83A87.85,87.85,0,0,0,216,96ZM128,152a56,56,0,1,1,56-56A56.06,56.06,0,0,1,128,152Zm0-96a40,40,0,1,0,40,40A40,40,0,0,0,128,56Z"/></svg>Most Market-Ready Solution</span>
+</div>
+
+<p>At the Construction Robotics Hackathon at the CTRL Lab (RWTH Aachen), our team took on the <em>Insulate the Wall</em> challenge: fitting soft mineral wool insulation into a timber wall with a <strong>Unitree G1</strong> humanoid. These walls are still insulated by hand, because soft, deformable materials are hard to handle for rigid automation.</p>
+
+<p>In one weekend we built a full pipeline from perception to action: sensor fusion, an LLM agent that plans with motion primitives, a simulation matched to the real insulation, and reinforcement learning. The code is on <a href="https://github.com/dweprinz/ctrl-hackathon-singelarity" target="_blank" rel="noopener">GitHub</a>.</p>
+
+<figure class="video-wrap">
+  <video controls playsinline preload="metadata" poster="/assets/videos/ctrl_hackathon_overview.jpg" aria-label="Overview video: perception on the real Unitree G1, the LLM agent in simulation, RL training, and pulling and pressing the insulation on the real robot">
+    <source src="/assets/videos/ctrl_hackathon_overview.mp4" type="video/mp4">
+  </video>
+  <figcaption class="cap">Overview: perception on the real G1, the agent in simulation, RL training, and the real robot pulling and pressing the insulation into place (real-robot clips sped up).</figcaption>
+</figure>
+
+<h2>Our agentic loop</h2>
+<p>All sensors on the robot and around the wall feed into one shared world model. An LLM agent asks that model where the insulation is, and acts by calling motion primitives such as pull and press.</p>
+
+<figure>
+  <div class="loop-card" role="img" aria-label="Animated diagram of the agentic loop: head RGB and depth (15 Hz), LiDAR (10 Hz), joints and IMU (500 Hz), and side camera depth (5 Hz) and RGB (2 Hz) flow into a fused world model; the LLM harness queries perceive_slab and measure_fill and executes pull and press primitives on the real robot">
+    <svg viewBox="0 0 1720 710" xmlns="http://www.w3.org/2000/svg">
+      <!-- Return loop dashed path (Harness -> Real World) -->
+      <path id="returnPath" d="M1512 400 L1512 606 Q1512 646 1472 646 L200 646 Q160 646 160 606 L160 462" fill="none" stroke="#3C5246" stroke-width="4" stroke-dasharray="14 12"/>
+
+      <!-- Real World -> Sensors -->
+      <path d="M290 342 L342 104" fill="none" stroke="#3C5246" stroke-width="2"/>
+      <path d="M290 342 L342 190" fill="none" stroke="#3C5246" stroke-width="2"/>
+      <path d="M290 342 L342 276" fill="none" stroke="#3C5246" stroke-width="2"/>
+      <path d="M290 342 L342 362" fill="none" stroke="#3C5246" stroke-width="2"/>
+      <path d="M290 342 L342 496" fill="none" stroke="#3C5246" stroke-width="2"/>
+      <path d="M290 342 L342 582" fill="none" stroke="#3C5246" stroke-width="2"/>
+
+      <!-- Sensors -> Fused World Model paths + rate-scaled pulses -->
+      <!-- head RGB 15 Hz -->
+      <path d="M612 104 c75 0 75 174 150 174" fill="none" stroke="#3C5246" stroke-width="2"/>
+      <circle cx="612" cy="104" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-0.0s" repeatCount="indefinite" path="M0 0 c75 0 75 174 150 174"/></circle>
+      <circle cx="612" cy="104" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-0.4s" repeatCount="indefinite" path="M0 0 c75 0 75 174 150 174"/></circle>
+      <circle cx="612" cy="104" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-0.8s" repeatCount="indefinite" path="M0 0 c75 0 75 174 150 174"/></circle>
+      <circle cx="612" cy="104" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M0 0 c75 0 75 174 150 174"/></circle>
+      <circle cx="612" cy="104" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-1.6s" repeatCount="indefinite" path="M0 0 c75 0 75 174 150 174"/></circle>
+      <circle cx="612" cy="104" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-2.0s" repeatCount="indefinite" path="M0 0 c75 0 75 174 150 174"/></circle>
+
+      <!-- head depth 15 Hz -->
+      <path d="M612 190 c75 0 75 114 150 114" fill="none" stroke="#3C5246" stroke-width="2"/>
+      <circle cx="612" cy="190" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-0.0s" repeatCount="indefinite" path="M0 0 c75 0 75 114 150 114"/></circle>
+      <circle cx="612" cy="190" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-0.4s" repeatCount="indefinite" path="M0 0 c75 0 75 114 150 114"/></circle>
+      <circle cx="612" cy="190" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-0.8s" repeatCount="indefinite" path="M0 0 c75 0 75 114 150 114"/></circle>
+      <circle cx="612" cy="190" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M0 0 c75 0 75 114 150 114"/></circle>
+      <circle cx="612" cy="190" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-1.6s" repeatCount="indefinite" path="M0 0 c75 0 75 114 150 114"/></circle>
+      <circle cx="612" cy="190" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-2.0s" repeatCount="indefinite" path="M0 0 c75 0 75 114 150 114"/></circle>
+
+      <!-- lidar 10 Hz -->
+      <path d="M612 276 c75 0 75 54 150 54" fill="none" stroke="#3C5246" stroke-width="2"/>
+      <circle cx="612" cy="276" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-0.0s" repeatCount="indefinite" path="M0 0 c75 0 75 54 150 54"/></circle>
+      <circle cx="612" cy="276" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" path="M0 0 c75 0 75 54 150 54"/></circle>
+      <circle cx="612" cy="276" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M0 0 c75 0 75 54 150 54"/></circle>
+      <circle cx="612" cy="276" r="6.5" fill="#6F8A7B"><animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" path="M0 0 c75 0 75 54 150 54"/></circle>
+
+      <!-- joints + IMU 500 Hz -->
+      <path d="M612 362 c75 0 75 -6 150 -6" fill="none" stroke="#3C5246" stroke-width="2"/>
+      <path d="M612 362 c75 0 75 -6 150 -6" fill="none" stroke="#6F8A7B" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12">
+        <animate attributeName="stroke-dashoffset" values="0;-140" dur="1s" repeatCount="indefinite"/>
+      </path>
+
+      <!-- side camera depth 5 Hz -->
+      <path d="M612 496 c75 0 75 -114 150 -114" fill="none" stroke="#3C5246" stroke-width="2"/>
+      <circle cx="612" cy="496" r="6.5" fill="#E08A52"><animateMotion dur="2.4s" begin="-0.0s" repeatCount="indefinite" path="M0 0 c75 0 75 -114 150 -114"/></circle>
+      <circle cx="612" cy="496" r="6.5" fill="#E08A52"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M0 0 c75 0 75 -114 150 -114"/></circle>
+
+      <!-- side camera RGB 2 Hz -->
+      <path d="M612 582 c75 0 75 -174 150 -174" fill="none" stroke="#3C5246" stroke-width="2"/>
+      <circle cx="612" cy="582" r="6.5" fill="#E08A52"><animateMotion dur="2.4s" begin="-0.0s" repeatCount="indefinite" path="M0 0 c75 0 75 -174 150 -174"/></circle>
+
+      <!-- World Model <-> Harness perception tool channels -->
+      <path d="M1332 326 L1102 326" fill="none" stroke="#3C5246" stroke-width="2"/>
+      <circle cx="1332" cy="326" r="6" fill="#E0B25A"><animateMotion dur="1.5s" begin="-0.0s" repeatCount="indefinite" path="M0 0 l-230 0"/></circle>
+      <circle cx="1332" cy="326" r="6" fill="#E0B25A"><animateMotion dur="1.5s" begin="-0.5s" repeatCount="indefinite" path="M0 0 l-230 0"/></circle>
+      <circle cx="1332" cy="326" r="6" fill="#E0B25A"><animateMotion dur="1.5s" begin="-1.0s" repeatCount="indefinite" path="M0 0 l-230 0"/></circle>
+
+      <path d="M1102 370 L1332 370" fill="none" stroke="#3C5246" stroke-width="2"/>
+      <circle cx="1102" cy="370" r="6" fill="#6F8A7B"><animateMotion dur="1.5s" begin="-0.0s" repeatCount="indefinite" path="M0 0 l230 0"/></circle>
+      <circle cx="1102" cy="370" r="6" fill="#6F8A7B"><animateMotion dur="1.5s" begin="-0.5s" repeatCount="indefinite" path="M0 0 l230 0"/></circle>
+      <circle cx="1102" cy="370" r="6" fill="#6F8A7B"><animateMotion dur="1.5s" begin="-1.0s" repeatCount="indefinite" path="M0 0 l230 0"/></circle>
+
+      <!-- Action orb traveling back from Harness to Real World -->
+      <circle r="24" fill="#E0B25A" opacity="0">
+        <animateMotion dur="4s" begin="-2.5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.62;1" calcMode="linear">
+          <mpath href="#returnPath"/>
+        </animateMotion>
+        <animate attributeName="opacity" values="0;0.24;0.24;0;0" keyTimes="0;0.04;0.58;0.63;1" dur="4s" begin="-2.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="11" fill="#E0B25A" opacity="0">
+        <animateMotion dur="4s" begin="-2.5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.62;1" calcMode="linear">
+          <mpath href="#returnPath"/>
+        </animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.58;0.63;1" dur="4s" begin="-2.5s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Group headers -->
+      <text x="342" y="54" class="loop-grp">ON THE ROBOT</text>
+      <text x="342" y="446" class="loop-grp">SIDE CAMERA</text>
+      <text x="1217" y="218" text-anchor="middle" class="loop-grp">PERCEPTION TOOLS</text>
+
+      <!-- Sensor chips -->
+      <g>
+        <rect x="342" y="72" width="270" height="64" rx="12" fill="#0F1A15" stroke="#8AA394" stroke-width="2"/>
+        <text x="358" y="111" class="loop-cn">head RGB</text>
+        <text x="596" y="111" text-anchor="end" class="loop-ch">15 Hz</text>
+
+        <rect x="342" y="158" width="270" height="64" rx="12" fill="#0F1A15" stroke="#8AA394" stroke-width="2"/>
+        <text x="358" y="197" class="loop-cn">head depth</text>
+        <text x="596" y="197" text-anchor="end" class="loop-ch">15 Hz</text>
+
+        <rect x="342" y="244" width="270" height="64" rx="12" fill="#0F1A15" stroke="#8AA394" stroke-width="2"/>
+        <text x="358" y="283" class="loop-cn">lidar</text>
+        <text x="596" y="283" text-anchor="end" class="loop-ch">10 Hz</text>
+
+        <rect x="342" y="330" width="270" height="64" rx="12" fill="#0F1A15" stroke="#8AA394" stroke-width="2"/>
+        <text x="358" y="369" class="loop-cn">joints + IMU</text>
+        <text x="596" y="369" text-anchor="end" class="loop-ch">500 Hz</text>
+
+        <rect x="342" y="464" width="270" height="64" rx="12" fill="#0F1A15" stroke="#E08A52" stroke-width="2"/>
+        <text x="358" y="503" class="loop-cn">depth</text>
+        <text x="596" y="503" text-anchor="end" class="loop-ch">5 Hz</text>
+
+        <rect x="342" y="550" width="270" height="64" rx="12" fill="#0F1A15" stroke="#E08A52" stroke-width="2"/>
+        <text x="358" y="589" class="loop-cn">RGB</text>
+        <text x="596" y="589" text-anchor="end" class="loop-ch">2 Hz</text>
+      </g>
+
+      <!-- REAL WORLD node -->
+      <rect x="30" y="222" width="260" height="240" rx="16" class="lnode-box" style="animation-delay:0s"/>
+      <text x="52" y="266" class="loop-k">REAL WORLD</text>
+      <text x="52" y="304" class="loop-sub">G1, tray, slab</text>
+      <text x="52" y="426" class="loop-mono lA l-static" style="animation-delay:0s">9 cm too far</text>
+      <text x="52" y="426" class="loop-mono lA" style="animation-delay:4s">2.5 cm too far</text>
+      <text x="52" y="426" class="loop-mono loop-gold lA" style="animation-delay:8s">seated</text>
+
+      <!-- FUSED WORLD MODEL node -->
+      <rect x="762" y="238" width="340" height="220" rx="16" class="lnode-box" style="animation-delay:-3.6s"/>
+      <text x="786" y="282" class="loop-k">FUSED WORLD MODEL</text>
+      <text x="786" y="324" class="loop-sub">robot pose (EKF)</text>
+      <text x="786" y="358" class="loop-sub">tray rim, height map</text>
+      <text x="786" y="392" class="loop-sub">slab pose, tilt, fill</text>
+
+      <!-- HARNESS node -->
+      <rect x="1332" y="256" width="358" height="184" rx="16" class="lnode-box" style="animation-delay:-2.5s"/>
+      <text x="1356" y="300" class="loop-k">HARNESS</text>
+      <text x="1356" y="338" class="loop-sub">LLM agent + tools</text>
+      <text x="1356" y="406" class="loop-mono lC l-static" style="animation-delay:1.5s">run_primitive("pull")</text>
+      <text x="1356" y="406" class="loop-mono lC" style="animation-delay:5.5s">run_primitive("press")</text>
+      <text x="1356" y="406" class="loop-mono loop-gold lC" style="animation-delay:9.5s">finish()</text>
+
+      <!-- Animated perception tool calls & answers -->
+      <text x="1217" y="304" text-anchor="middle" class="loop-mono loop-gold lA l-static" style="animation-delay:0s">perceive_slab()</text>
+      <text x="1217" y="304" text-anchor="middle" class="loop-mono loop-gold lA" style="animation-delay:4s">perceive_slab()</text>
+      <text x="1217" y="304" text-anchor="middle" class="loop-mono loop-gold lA" style="animation-delay:8s">measure_fill()</text>
+
+      <text x="1217" y="410" text-anchor="middle" class="loop-mono lB l-static" style="animation-delay:0.75s">9 cm too far</text>
+      <text x="1217" y="410" text-anchor="middle" class="loop-mono lB" style="animation-delay:4.75s">2.5 cm too far</text>
+      <text x="1217" y="410" text-anchor="middle" class="loop-mono loop-gold lB" style="animation-delay:8.75s">seated, +0.3 cm</text>
+
+      <!-- Bottom primitive return labels -->
+      <text x="1040" y="624" text-anchor="middle" class="loop-muted">PRIMITIVE TOOLS &middot; each motion primitive is one tool call</text>
+      <text x="1040" y="688" text-anchor="middle" class="loop-mono loop-gold lC l-static" style="animation-delay:1.5s">run_primitive("pull")</text>
+      <text x="1040" y="688" text-anchor="middle" class="loop-mono loop-gold lC" style="animation-delay:5.5s">run_primitive("press")</text>
+    </svg>
+  </div>
+  <figcaption class="cap">Example loop: the agent checks the insulation, then pulls and presses until it is seated.</figcaption>
+</figure>
+
+<h2>What we built</h2>
+<ul>
+  <li><b>Perception.</b> Combined the robot's cameras, LiDAR and joint sensors with an external depth camera to track both the robot and the insulation.</li>
+  <li><b>Simulation and RL.</b> Matched a simulation of the deformable insulation to real measurements, then trained pressing policies with reinforcement learning across thousands of randomized scenes.</li>
+  <li><b>LLM agent.</b> An agent that checks the state of the insulation and chains safe motion primitives (grasp, pull, press), in simulation or on the real robot.</li>
+</ul>
+
+<h2>On the real robot</h2>
+<p>Three pulls and one press on the real G1:</p>
+<div class="stats">
+  <div class="stat"><div class="sk">Offset</div><div class="sv">10.7 &rarr; <span>0.7 cm</span></div></div>
+  <div class="stat"><div class="sk">Rotation</div><div class="sv">13&deg; &rarr; <span>0&deg;</span></div></div>
+  <div class="stat"><div class="sk">Edge height</div><div class="sv">4.5 &rarr; <span>0.6 cm</span></div></div>
+</div>
+
+<h2>Team</h2>
+<p>Jakob Kaiser, Thijmen Nijdam, Derck Prinzhorn, and Juell Sprott (Team Singelarity).</p>
+
+<p><a href="https://github.com/dweprinz/ctrl-hackathon-singelarity" target="_blank" rel="noopener">Code on GitHub</a> &middot; <a href="/#robot-learning">Back to Robot learning</a></p>
